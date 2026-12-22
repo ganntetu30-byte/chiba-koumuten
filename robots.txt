@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ganntetu30-byte.github.io/chiba-koumuten/sitemap.xml
